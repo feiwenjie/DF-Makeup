@@ -5,6 +5,9 @@
 
 ## Overview
 
+### Framework
+
+![DF-Makeup framework](images/framework.png)
 **Semantic-Guided Selective High-Frequency Enhancement for Unsupervised Makeup Transfer**
 
 DF-Makeup is a dual-frequency generative adversarial framework for unsupervised makeup transfer. It combines low-frequency makeup-style transfer with selective high-frequency detail enhancement to transfer reference makeup while preserving source facial structure.
@@ -47,6 +50,7 @@ Training and inference instructions, configuration details, and checkpoint infor
 
 Qualitative examples and instructions for reproducing the reported evaluations are being prepared.
 
+![DF-Makeup qualitative results](images/results.png)
 ## Citation
 
 The manuscript has not yet been accepted for publication. A provisional citation is provided below:
