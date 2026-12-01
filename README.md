@@ -5,8 +5,6 @@
 
 ## Overview
 
-### Framework
-
 ![DF-Makeup framework](images/framework.png)
 **Semantic-Guided Selective High-Frequency Enhancement for Unsupervised Makeup Transfer**
 
