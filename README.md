@@ -12,12 +12,6 @@ DF-Makeup is a dual-frequency generative adversarial framework for unsupervised 
 
 The framework uses semantic correspondence, region-constrained high-frequency detail injection, and adaptive gating to model fine-grained makeup details. A regional high-frequency consistency loss further constrains makeup detail transfer and source-detail preservation.
 
-## Method Highlights
-
-- Low-frequency makeup-style alignment guided by semantic correspondence.
-- Selective high-frequency detail injection within makeup-sensitive regions.
-- Regional high-frequency consistency supervision for detail transfer and preservation.
-
 ## Experimental Environment
 
 The experiments reported in the manuscript used:
